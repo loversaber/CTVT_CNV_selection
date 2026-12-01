@@ -27,6 +27,8 @@ not run without changes.
 - Draw the tumour trees with copy number per segment, and chromosome maps of gain and loss
   events.
 
+`Step0_Correct_events_dev/`: earlier development versions of the Step 0 scripts.
+
 ### Step 1. Select segments with recurrent change and annotate genes
 `Step1_selected_CNC_Events/`
 
